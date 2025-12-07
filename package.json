@@ -1,0 +1,23 @@
+{
+  "name": "task-manager-with-node",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/premraj92/task-manager-with-node.git"
+  },
+  "author": "sathish raj",
+  "license": "ISC",
+  "description": "A simple task manager built with node, express, mongoDB",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
